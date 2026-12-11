@@ -1,0 +1,50 @@
+{
+  "description": "常驻文档与领域规格的行数/字符数上限（[BUDGET-GATE]）",
+  "spec_defaults": {
+    "warn_lines": 160,
+    "max_lines": 200,
+    "max_chars": 10000
+  },
+  "files": {
+    "AGENTS.md": {
+      "max_lines": 90,
+      "max_chars": 4500,
+      "required": true
+    },
+    "docs/architecture.md": {
+      "max_lines": 120,
+      "max_chars": 6000,
+      "required": true
+    },
+    "docs/AGENTS.md": {
+      "max_lines": 80,
+      "max_chars": 4200,
+      "required": true
+    },
+    ".agents/notes/AGENTS.md": {
+      "max_lines": 45,
+      "max_chars": 2200,
+      "required": true
+    },
+    ".agents/notes/implemented/AGENTS.md": {
+      "max_lines": 30,
+      "max_chars": 1500,
+      "required": true
+    },
+    ".agents/notes/archived/AGENTS.md": {
+      "max_lines": 30,
+      "max_chars": 1500,
+      "required": true
+    },
+    "docs/glossary.md": {
+      "max_lines": 60,
+      "max_chars": 3500,
+      "required": true
+    },
+    "docs/specs/README.md": {
+      "max_lines": 50,
+      "max_chars": 2500,
+      "required": true
+    }
+  }
+}
